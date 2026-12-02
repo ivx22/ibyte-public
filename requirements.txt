@@ -1,0 +1,5 @@
+# Top-level dependencies only.
+Appium-Python-Client==6.1.7
+Pillow==13.0.0
+fastapi==0.165.0
+uvicorn==0.55.0

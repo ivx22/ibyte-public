@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>iByte</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/runs"><span class="brand-mark" aria-hidden="true"></span>iByte</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/runs" data-nav="runs">Run</a>
+      <a href="#/inspect" data-nav="inspect">Inspect</a>
+      <a href="#/scripts" data-nav="scripts">Scripts</a>
+      <a href="#/history" data-nav="history">Results</a>
+      <a href="#/devices" data-nav="devices">Phones</a>
+      <a href="#/settings" data-nav="settings">Settings</a>
+    </nav>
+    <span class="demo-pill">Connecting…</span>
+  </header>
+  <main id="view" class="view" tabindex="-1"></main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="api.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "id": "stock-apps",
+  "name": "Stock apps",
+  "app": "com.apple.Preferences",
+  "note": "Apple's own apps. Used to check the framework itself.",
+  "scripts": {
+    "settings_spike.py": {
+      "title": "Settings opens, scrolls and taps",
+      "est_sec": 25
+    },
+    "measure_spike.py": {
+      "title": "Tree-read and screenshot timings",
+      "est_sec": 65
+    },
+    "autolock_check.py": {
+      "title": "Sanity: Auto-Lock is set to Never",
+      "est_sec": 30
+    },
+    "autolock_set_never.py": {
+      "title": "Set Auto-Lock to Never (changes a setting)",
+      "est_sec": 40
+    }
+  }
+}
